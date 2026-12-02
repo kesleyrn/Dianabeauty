@@ -1,14 +1,14 @@
 @import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&display=swap");
 
 :root {
-  --ink: #29211f;
-  --muted: #766b66;
-  --paper: #fbf8f4;
-  --cream: #f2ebe4;
-  --rose: #a44f4f;
-  --rose-dark: #713e3b;
-  --line: #e8dfd7;
-  --white: #fffdfa;
+  --ink: #111111;
+  --muted: #333333;
+  --paper: #ffffff;
+  --cream: #f5f5f5;
+  --rose: #d00000;
+  --rose-dark: #900000;
+  --line: #dddddd;
+  --white: #ffffff;
 }
 
 * {
@@ -24,7 +24,7 @@ body {
   background: var(--paper);
   color: var(--ink);
   font-family: "Montserrat", "Segoe UI", sans-serif;
-  font-size: 15px;
+  font-size: 16px;
   line-height: 1.75;
   -webkit-font-smoothing: antialiased;
 }
@@ -82,9 +82,14 @@ textarea {
   display: flex;
   align-items: center;
   gap: 38px;
-  color: #5f5550;
-  font-size: 12px;
-  font-weight: 600;
+  color: #333333;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.menu-toggle,
+.mobile-nav-cta {
+  display: none;
 }
 
 .main-nav a,
@@ -109,7 +114,7 @@ textarea {
   background: var(--rose);
   color: white;
   cursor: pointer;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
   letter-spacing: 0.035em;
   transition: background 160ms ease, color 160ms ease;
@@ -123,7 +128,7 @@ textarea {
 .button-small {
   min-height: 42px;
   padding-inline: 17px;
-  font-size: 10px;
+  font-size: 12px;
 }
 
 .hero {
@@ -147,7 +152,7 @@ textarea {
 .eyebrow {
   margin: 0 0 16px;
   color: var(--rose);
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.18em;
   line-height: 1.6;
@@ -171,8 +176,8 @@ textarea {
 .hero-description {
   max-width: 430px;
   margin: 24px 0 27px;
-  color: #6d625d;
-  font-size: 13px;
+  color: #333333;
+  font-size: 16px;
   line-height: 1.9;
 }
 
@@ -187,7 +192,7 @@ textarea {
   align-items: center;
   gap: 11px;
   color: var(--rose-dark);
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 700;
 }
 
@@ -206,8 +211,9 @@ textarea {
 
 .hero-location {
   margin: 34px 0 0;
-  color: #766a64;
-  font-size: 10px;
+  color: #333333;
+  font-size: 13px;
+  font-weight: 600;
 }
 
 .hero-location span {
@@ -218,8 +224,8 @@ textarea {
 .hero-photo {
   position: relative;
   min-height: 600px;
-  background-color: #b7a39a;
-  background-image: linear-gradient(0deg, rgb(31 21 18 / 25%), transparent 48%),
+  background-color: #777777;
+  background-image: linear-gradient(0deg, rgb(0 0 0 / 35%), transparent 48%),
     url("https://images.unsplash.com/photo-1487412720507-e7ab37603c6f?auto=format&fit=crop&w=1200&q=85");
   background-position: center 38%;
   background-size: cover;
@@ -234,7 +240,8 @@ textarea {
   display: flex;
   justify-content: space-between;
   color: white;
-  font-size: 10px;
+  font-size: 13px;
+  font-weight: 700;
   letter-spacing: 0.04em;
 }
 
@@ -257,18 +264,26 @@ textarea {
   border-radius: 50%;
   background: var(--paper);
   color: var(--rose-dark);
-  font-size: 7px;
+  font-size: 10px;
+  font-weight: 700;
   letter-spacing: 0.11em;
   line-height: 1.8;
   text-transform: uppercase;
+  text-align: center;
   transform: rotate(-9deg);
   animation: stamp-arrive 650ms cubic-bezier(0.2, 0.8, 0.25, 1) 350ms both;
 }
 
 .hero-stamp strong {
-  font-size: 12px;
+  font-size: 14px;
   letter-spacing: 0.025em;
   text-transform: none;
+}
+
+.hero-stamp span {
+  display: block;
+  width: 100%;
+  line-height: 1.25;
 }
 
 .section-padding {
@@ -312,7 +327,8 @@ textarea {
   max-width: 540px;
   margin: 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 15px;
+  line-height: 1.75;
 }
 
 .welcome-bottom .text-link {
@@ -339,7 +355,8 @@ textarea {
   max-width: 380px;
   margin: 0 0 4px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
+  line-height: 1.75;
 }
 
 .service-grid {
@@ -361,30 +378,30 @@ textarea {
 .service-card:hover {
   z-index: 1;
   background: var(--paper);
-  box-shadow: 0 12px 28px rgb(52 37 31 / 8%);
+  box-shadow: 0 12px 28px rgb(0 0 0 / 8%);
   transform: translateY(-4px);
 }
 
 .service-number,
 .values-grid article > span {
   color: var(--rose);
-  font-size: 9px;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.1em;
 }
 
 .service-card h3 {
   margin: 35px 0 10px;
-  font-size: 15px;
-  font-weight: 600;
+  font-size: 18px;
+  font-weight: 700;
   letter-spacing: -0.035em;
 }
 
 .service-card p {
   margin: 0;
   color: var(--muted);
-  font-size: 10px;
-  line-height: 1.9;
+  font-size: 14px;
+  line-height: 1.75;
 }
 
 .card-link {
@@ -395,7 +412,7 @@ textarea {
   width: 27px;
   height: 27px;
   place-items: center;
-  border: 1px solid #d8c8bd;
+  border: 1px solid #cccccc;
   border-radius: 50%;
   color: var(--rose-dark);
   font-size: 12px;
@@ -416,13 +433,13 @@ textarea {
   display: grid;
   min-height: 470px;
   grid-template-columns: 1fr 1fr;
-  background: #352a27;
+  background: #111111;
   color: var(--white);
 }
 
 .academy-photo {
   min-height: 420px;
-  background-color: #6f5c52;
+  background-color: #777777;
   background-image: url("https://images.unsplash.com/photo-1516975080664-ed2fc6a32937?auto=format&fit=crop&w=1100&q=85");
   background-position: center;
   background-size: cover;
@@ -435,7 +452,7 @@ textarea {
 }
 
 .academy-copy .eyebrow {
-  color: #d7a29a;
+  color: #ffffff;
 }
 
 .academy-copy h2 {
@@ -449,8 +466,9 @@ textarea {
 .academy-copy > p:not(.eyebrow) {
   max-width: 410px;
   margin: 18px 0 23px;
-  color: #d1c6c0;
-  font-size: 11px;
+  color: #ffffff;
+  font-size: 15px;
+  line-height: 1.75;
 }
 
 .gallery-heading {
@@ -467,7 +485,7 @@ textarea {
 .gallery-photo {
   position: relative;
   overflow: hidden;
-  background-color: #d7c6ba;
+  background-color: #777777;
   background-position: center;
   background-size: cover;
 }
@@ -503,7 +521,7 @@ textarea {
 
 .closing {
   padding-block: 82px;
-  background: #f0e5dc;
+  background: #f5f5f5;
   text-align: center;
 }
 
@@ -521,7 +539,7 @@ textarea {
 .closing-inner > p:not(.eyebrow) {
   margin: 12px 0 24px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .page-intro {
@@ -546,7 +564,7 @@ textarea {
   max-width: 500px;
   margin: 19px auto 0;
   color: var(--muted);
-  font-size: 12px;
+  font-size: 15px;
 }
 
 .story-grid {
@@ -558,7 +576,7 @@ textarea {
 
 .story-photo {
   min-height: 500px;
-  background-color: #c4ada1;
+  background-color: #777777;
   background-image: url("https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1000&q=85");
   background-position: center;
   background-size: cover;
@@ -575,7 +593,8 @@ textarea {
 .story-copy > p:not(.eyebrow) {
   margin: 0 0 15px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 15px;
+  line-height: 1.75;
 }
 
 .story-copy .button {
@@ -595,8 +614,8 @@ textarea {
 
 .values-grid h2 {
   margin: 20px 0 7px;
-  font-size: 17px;
-  font-weight: 600;
+  font-size: 20px;
+  font-weight: 700;
   letter-spacing: -0.04em;
 }
 
@@ -604,12 +623,13 @@ textarea {
   max-width: 300px;
   margin: 0;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
+  line-height: 1.75;
 }
 
 .about-end {
   padding-block: 64px;
-  background: #f0e5dc;
+  background: #f5f5f5;
 }
 
 .about-end-inner {
@@ -644,7 +664,7 @@ textarea {
   max-width: 390px;
   margin: 0 0 28px;
   color: var(--muted);
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .contact-detail {
@@ -656,16 +676,16 @@ textarea {
 
 .detail-label {
   color: var(--muted);
-  font-size: 9px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 700;
   letter-spacing: 0.1em;
   text-transform: uppercase;
 }
 
 .contact-detail a {
   width: fit-content;
-  font-size: 11px;
-  font-weight: 600;
+  font-size: 14px;
+  font-weight: 700;
 }
 
 .contact-detail a:hover {
@@ -680,8 +700,8 @@ textarea {
 
 .contact-form label {
   margin: 0 0 6px;
-  font-size: 10px;
-  font-weight: 600;
+  font-size: 13px;
+  font-weight: 700;
 }
 
 .contact-form input,
@@ -690,11 +710,11 @@ textarea {
   width: 100%;
   margin: 0 0 17px;
   padding: 12px 13px;
-  border: 1px solid #dfd5cd;
+  border: 1px solid #cccccc;
   border-radius: 2px;
   background: var(--white);
   color: var(--ink);
-  font-size: 11px;
+  font-size: 14px;
 }
 
 .contact-form input,
@@ -710,7 +730,7 @@ textarea {
 .contact-form input:focus,
 .contact-form select:focus,
 .contact-form textarea:focus {
-  outline: 2px solid #bb8079;
+  outline: 2px solid var(--rose);
   outline-offset: 1px;
 }
 
@@ -721,13 +741,13 @@ textarea {
 .form-note {
   margin: 9px 0 0;
   color: var(--muted);
-  font-size: 9px;
+  font-size: 12px;
 }
 
 .site-footer {
   padding: 60px 0 20px;
-  background: #302724;
-  color: #eee5df;
+  background: #111111;
+  color: #ffffff;
 }
 
 .footer-main {
@@ -738,7 +758,7 @@ textarea {
 }
 
 .footer-brand {
-  font-size: 17px;
+  font-size: 19px;
   font-weight: 700;
   letter-spacing: -0.05em;
 }
@@ -746,14 +766,15 @@ textarea {
 .footer-intro p {
   max-width: 285px;
   margin: 14px 0 17px;
-  color: #c3b5ac;
-  font-size: 10px;
+  color: #ffffff;
+  font-size: 14px;
+  line-height: 1.75;
 }
 
 .footer-note {
-  color: #d7a29a;
-  font-size: 9px;
-  font-weight: 600;
+  color: #ffffff;
+  font-size: 12px;
+  font-weight: 700;
   letter-spacing: 0.06em;
 }
 
@@ -762,14 +783,14 @@ textarea {
   flex-direction: column;
   align-items: flex-start;
   gap: 7px;
-  color: #d1c5bd;
-  font-size: 10px;
+  color: #ffffff;
+  font-size: 13px;
 }
 
 .footer-column h2 {
   margin: 2px 0 8px;
-  color: #fffaf5;
-  font-size: 10px;
+  color: #ffffff;
+  font-size: 12px;
   font-weight: 700;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -785,8 +806,8 @@ textarea {
   gap: 20px;
   padding-top: 16px;
   border-top: 1px solid rgb(255 255 255 / 15%);
-  color: #a99a91;
-  font-size: 9px;
+  color: #ffffff;
+  font-size: 12px;
 }
 
 .whatsapp-float {
@@ -801,15 +822,15 @@ textarea {
   padding: 0 16px;
   border: 1px solid rgb(255 255 255 / 40%);
   border-radius: 24px;
-  background: #315b49;
-  box-shadow: 0 5px 20px rgb(34 24 20 / 18%);
+  background: var(--rose);
+  box-shadow: 0 5px 20px rgb(0 0 0 / 18%);
   color: white;
-  font-size: 10px;
+  font-size: 12px;
   font-weight: 700;
 }
 
 .whatsapp-float:hover {
-  background: #254a39;
+  background: var(--rose-dark);
 }
 
 @keyframes rise-in {
@@ -875,6 +896,88 @@ textarea {
     width: min(100% - 48px, 700px);
   }
 
+  .header-inner {
+    position: relative;
+  }
+
+  .menu-toggle {
+    display: flex;
+    width: 44px;
+    height: 44px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 1px solid var(--line);
+    border-radius: 50%;
+    background: var(--white);
+    cursor: pointer;
+  }
+
+  .menu-toggle span {
+    width: 18px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--ink);
+    transition: transform 180ms ease, opacity 180ms ease;
+  }
+
+  .menu-open .menu-toggle span:nth-child(1) {
+    transform: translateY(7px) rotate(45deg);
+  }
+
+  .menu-open .menu-toggle span:nth-child(2) {
+    opacity: 0;
+  }
+
+  .menu-open .menu-toggle span:nth-child(3) {
+    transform: translateY(-7px) rotate(-45deg);
+  }
+
+  .main-nav {
+    position: absolute;
+    z-index: 5;
+    top: calc(100% - 8px);
+    right: 24px;
+    left: 24px;
+    display: none;
+    align-items: stretch;
+    flex-direction: column;
+    gap: 0;
+    padding: 12px;
+    border: 1px solid var(--line);
+    background: var(--white);
+    box-shadow: 0 16px 36px rgb(0 0 0 / 12%);
+  }
+
+  .menu-open .main-nav {
+    display: flex;
+  }
+
+  .main-nav a {
+    padding: 13px 12px;
+    border-bottom: 1px solid var(--line);
+  }
+
+  .main-nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .main-nav .mobile-nav-cta {
+    display: flex;
+    min-height: 46px;
+    align-items: center;
+    justify-content: center;
+    margin-top: 10px;
+    border: 1px solid var(--rose);
+    background: var(--rose);
+    color: var(--white);
+  }
+
+  .header-cta {
+    display: none;
+  }
+
   .hero {
     min-height: 520px;
     grid-template-columns: 1fr 0.8fr;
@@ -920,7 +1023,7 @@ textarea {
 
 @media (max-width: 600px) {
   body {
-    font-size: 14px;
+    font-size: 16px;
   }
 
   .container {
@@ -933,12 +1036,12 @@ textarea {
   }
 
   .brand {
-    font-size: 11px;
+    font-size: 13px;
   }
 
   .main-nav {
-    gap: 14px;
-    font-size: 10px;
+    gap: 0;
+    font-size: 13px;
   }
 
   .header-cta {
@@ -963,7 +1066,7 @@ textarea {
 
   .hero-description {
     margin-block: 17px 22px;
-    font-size: 12px;
+    font-size: 15px;
   }
 
   .hero-actions {
@@ -976,15 +1079,17 @@ textarea {
   }
 
   .hero-stamp {
-    right: 19px;
-    bottom: 280px;
-    width: 82px;
-    height: 82px;
-    font-size: 6px;
+    right: 18px;
+    bottom: 18px;
+    width: 96px;
+    height: 96px;
+    padding: 8px;
+    font-size: 9px;
+    line-height: 1.35;
   }
 
   .hero-stamp strong {
-    font-size: 10px;
+    font-size: 13px;
   }
 
   .section-padding {

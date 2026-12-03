@@ -149,6 +149,34 @@ export default function HomePage() {
         </div>
       </section>
 
+      <section className="values home-values section-padding">
+        <div className="container">
+          <div className="home-values-heading">
+            <p className="eyebrow">Our approach</p>
+            <h2>What matters to us</h2>
+          </div>
+          <div className="values-grid">
+            <article>
+              <span>01</span>
+              <h2>Keep it personal.</h2>
+              <p>We start with you, not a trend or a one-size-fits-all look.</p>
+            </article>
+            <article>
+              <span>02</span>
+              <h2>Learn by doing.</h2>
+              <p>Good skills come from getting hands-on and asking questions.</p>
+            </article>
+            <article>
+              <span>03</span>
+              <h2>Make room to grow.</h2>
+              <p>
+                Everyone starts somewhere. We make sure you feel welcome there.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
       <section className="academy">
         <div
           className="academy-photo"

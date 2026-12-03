@@ -25,7 +25,9 @@ export function ContactForm() {
       <label htmlFor="topic">What can we help with?</label>
       <select id="topic" name="topic" defaultValue="Makeup booking">
         <option>Makeup booking</option>
-        <option>Academy enrollment</option>
+        <option>3-month training course</option>
+        <option>6-month training course</option>
+        <option>9-month training course</option>
         <option>Something else</option>
       </select>
       <label htmlFor="message">A little more about it</label>
@@ -33,7 +35,7 @@ export function ContactForm() {
         id="message"
         name="message"
         rows={5}
-        placeholder="Your date, the look you have in mind, or any questions..."
+        placeholder="Your date, the course you are interested in, or any questions..."
       />
       <button className="button form-submit" type="submit">
         Send us a WhatsApp <span aria-hidden="true">↗</span>

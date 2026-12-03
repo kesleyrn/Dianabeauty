@@ -9,11 +9,11 @@ export const metadata: Metadata = {
     template: "%s | Diana Beauty & Academy",
   },
   description:
-    "Thoughtful makeup for your big moments and practical beauty training in Kimironko, Kigali. We learn by practice.",
+    "Makeup artistry and 3-, 6-, or 9-month beauty training courses with an RTB-accredited certificate in Kimironko, Kigali.",
   openGraph: {
     title: "Diana Beauty & Academy",
     description:
-      "Makeup artistry and hands-on beauty training in Kimironko, Kigali.",
+      "Makeup artistry and 3-, 6-, or 9-month beauty training courses with an RTB-accredited certificate in Kigali.",
     type: "website",
     locale: "en_RW",
   },
@@ -26,7 +26,7 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>
+      <body suppressHydrationWarning>
         <Header />
         <main>{children}</main>
         <Footer />

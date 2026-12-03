@@ -4,7 +4,7 @@ import { ContactForm } from "@/components/ContactForm";
 export const metadata: Metadata = {
   title: "Get in touch",
   description:
-    "Book makeup or ask about beauty classes at Diana Beauty & Academy in Kimironko, Kigali.",
+    "Ask about 3-, 6-, and 9-month beauty courses and RTB-accredited certificates at Diana Beauty & Academy in Kigali.",
 };
 
 export default function ContactPage() {
@@ -19,8 +19,9 @@ export default function ContactPage() {
             <span>hear from you.</span>
           </h1>
           <p>
-            Tell us what you&apos;re planning, or what you&apos;d like to learn.
-            We&apos;ll take it from there.
+            Ask us about our 3-, 6-, and 9-month beauty courses and RTB-accredited
+            certificate, or tell us what you&apos;re planning. We&apos;ll take it
+            from there.
           </p>
         </div>
       </section>

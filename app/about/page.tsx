@@ -4,7 +4,7 @@ import Link from "next/link";
 export const metadata: Metadata = {
   title: "Our story",
   description:
-    "Meet Diana Beauty & Academy, a welcoming makeup studio and hands-on beauty school in Kimironko, Kigali.",
+    "Meet Diana Beauty & Academy in Kigali. Explore practical 3-, 6-, and 9-month beauty training courses with an RTB-accredited certificate.",
 };
 
 export default function AboutPage() {
@@ -43,6 +43,10 @@ export default function AboutPage() {
               That same thought shapes our academy. Instead of just watching
               from the side, students get stuck in — building skills through
               practice, patience and a little bit of play.
+            </p>
+            <p>
+              Choose a 3-, 6-, or 9-month short course. Students who complete
+              their training receive an RTB-accredited certificate.
             </p>
             <p>
               We&apos;re based in Kimironko, near Simba, and we&apos;d love to

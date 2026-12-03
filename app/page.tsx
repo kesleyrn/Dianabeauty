@@ -100,7 +100,11 @@ export default function HomePage() {
           <div className="section-heading">
             <div>
               <p className="eyebrow">What brings you in?</p>
-              <h2>A good place to start.</h2>
+              <h2>
+                Beauty for the moment.
+                <br />
+                <span>Skills for the future.</span>
+              </h2>
             </div>
             <p>
               Getting ready for something special? Or ready to learn something
@@ -108,36 +112,84 @@ export default function HomePage() {
             </p>
           </div>
           <div className="service-grid">
-            {services.map((service) => (
-              <article className="service-card" key={service.number}>
-                <span className="service-number">{service.number}</span>
-                <h3>{service.title}</h3>
-                <p>{service.description}</p>
-                <Link
-                  className="card-link"
-                  href="/contact"
-                  aria-label={`Ask us about ${service.title.toLowerCase()}`}
+            {services.map((service) => {
+              const isFeatured =
+                service.number === "01" || service.number === "04";
+
+              return (
+                <article
+                  className={
+                    isFeatured
+                      ? "service-card service-card-featured"
+                      : "service-card"
+                  }
+                  key={service.number}
                 >
-                  <span aria-hidden="true">↗</span>
-                </Link>
-              </article>
-            ))}
+                  <div className="service-card-top">
+                    <span className="service-number">{service.number}</span>
+                    <span className="service-kicker">
+                      {service.number === "04" ? "Most popular" : "Diana Beauty"}
+                    </span>
+                  </div>
+                  <div className="service-card-copy">
+                    <h3>{service.title}</h3>
+                    <p>{service.description}</p>
+                  </div>
+                  <Link
+                    className="card-link"
+                    href="/contact"
+                    aria-label={`Ask us about ${service.title.toLowerCase()}`}
+                  >
+                    <span aria-hidden="true">↗</span>
+                  </Link>
+                </article>
+              );
+            })}
           </div>
         </div>
       </section>
 
       <section className="academy">
-        <div className="academy-photo" role="img" aria-label="Makeup brushes ready for a lesson" />
+        <div
+          className="academy-photo"
+          role="img"
+          aria-label="Makeup brushes ready for a lesson"
+        >
+          <span className="academy-photo-label" aria-hidden="true">
+            Learn · Practice · Grow
+          </span>
+        </div>
         <div className="academy-copy">
           <p className="eyebrow">For the ones who want to learn</p>
-          <h2>Less watching.<br />More doing.</h2>
+          <h2>
+            Less watching.
+            <br />
+            <span>More doing.</span>
+          </h2>
           <p>
-            Our academy is built around practice. Get comfortable with your
-            tools, work on real techniques, and grow your confidence one look
-            at a time.
+            Choose a 3-, 6-, or 9-month course and build real skills through
+            guided, hands-on practice.
           </p>
-          <Link className="text-link light-link" href="/about">
-            See what we believe in <span aria-hidden="true">→</span>
+          <div className="academy-options" aria-label="Course durations">
+            <span>
+              <strong>3</strong>
+              <small>months</small>
+            </span>
+            <span>
+              <strong>6</strong>
+              <small>months</small>
+            </span>
+            <span>
+              <strong>9</strong>
+              <small>months</small>
+            </span>
+          </div>
+          <p className="academy-certificate">
+            <span aria-hidden="true">✓</span>
+            RTB-accredited certificate on completion
+          </p>
+          <Link className="button academy-cta" href="/about">
+            See what we believe in <span aria-hidden="true">↗</span>
           </Link>
         </div>
       </section>

@@ -13,7 +13,9 @@ export function Footer() {
               Good makeup should still feel like you. Good teaching should leave
               you confident enough to do it yourself.
             </p>
-            <span className="footer-note">We learn by practice.</span>
+            <span className="footer-note">
+              3, 6 &amp; 9-month courses · RTB-accredited certificate
+            </span>
           </div>
           <div className="footer-column">
             <h2>Explore</h2>
